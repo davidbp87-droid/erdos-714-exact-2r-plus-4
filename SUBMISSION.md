@@ -37,3 +37,5 @@ result, not a complete solution of Erdős Problem #714 and not a prize
 claim.
 
 — David Balsa <davidbp87@gmail.com>
+
+Repository: https://github.com/davidbp87-droid/erdos-714-exact-2r-plus-4

@@ -83,3 +83,5 @@ Prepared with AI assistance (Muse Spark 1.3) at the authorisation of
 David Balsa, who did not personally check the mathematics. Not peer
 reviewed. Partial finite result only — not a complete solution of
 Erdős Problem #714 and not a prize claim.
+
+Repository: https://github.com/davidbp87-droid/erdos-714-exact-2r-plus-4

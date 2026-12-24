@@ -1,0 +1,22 @@
+Erdos #714, n=2r+4 witness search, 2026-12-24. All runs nice -n 10.
+Encoding: search_sat.py (python-sat). Pilot first: MILP (HiGHS via SciPy)
+full partition constraints r=4 reached only incumbent m=19, dual bound 7,
+in 60s; SAT was far stronger. Glucose3 r=4 m<=14 did not finish in 120s
+(consistent with the averaging bound m>=17 proved afterwards).
+
+Witness-producing runs (witnesses in witnesses.json, re-verified by verify.py):
+  python3 search_sat.py 3 15 0 cadical   -> SAT, 0.072s, vars=495, clauses=3015
+  python3 search_sat.py 4 17 0 cadical   -> SAT, 1.591s, vars=899, clauses=19023
+    (m<=18 first: SAT 0.215s; m<=16, m<=15: no verdict in 35s each)
+  python3 search_sat.py 5 18 0 cadical   -> SAT, 6.723s, vars=1405, clauses=128809
+    (m<=20: SAT 0.936s; m<=19: SAT 3.082s)
+  python3 search_sat.py 6 20 4 glucose   -> SAT, 22.026s, vars=2824, clauses=846440
+    (m<=21 cadical: SAT 5.195s; m<=20 cadical with/without degree cap:
+     no verdict in 45s/60s; m<=19 degree cap 3 cadical: no verdict in 60s)
+
+Degree cap justification: deg(v) <= m - m'(r) since e(H-v) >= m'(r).
+For r=6, m=20: cap 4. For r=6, m=19: cap 3.
+
+r=6, m=19 (would give ex(16;K6,6)=101, exact): Glucose with degree cap 3
+run separately; outcome recorded in README/RESEARCH.md. No UNSAT claim is
+made for m=19 unless that run returns UNSAT.

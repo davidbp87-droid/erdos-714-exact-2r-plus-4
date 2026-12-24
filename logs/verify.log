@@ -1,0 +1,14 @@
+r=3 n=10: |E(H)|=15, K_r,r in complement: False, m'(3)=12, averaging m>=15, ex>=30
+  exact: ex(10; K_3,3) = 30
+r=4 n=12: |E(H)|=17, K_r,r in complement: False, m'(4)=14, averaging m>=17, ex>=49
+  exact: ex(12; K_4,4) = 49
+r=5 n=14: |E(H)|=18, K_r,r in complement: False, m'(5)=15, averaging m>=18, ex>=73
+  exact: ex(14; K_5,5) = 73
+r=6 n=16: |E(H)|=20, K_r,r in complement: False, m'(6)=16, averaging m>=19, ex>=100
+  bounds: 100 <= ex(16; K_6,6) <= 101
+control empty H, r=4: K_r,r present = True (must be True)
+control matching H, r=4: K_r,r present = True (must be True)
+control empty H, r=3: K_r,r present = True (must be True)
+control single edge H, r=5: K_r,r present = True (must be True)
+control complete H, r=3: K_r,r present = False (must be False)
+ALL CHECKS PASS

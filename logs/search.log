@@ -20,3 +20,5 @@ For r=6, m=20: cap 4. For r=6, m=19: cap 3.
 r=6, m=19 (would give ex(16;K6,6)=101, exact): Glucose with degree cap 3
 run separately; outcome recorded in README/RESEARCH.md. No UNSAT claim is
 made for m=19 unless that run returns UNSAT.
+r=6, m=19 update: Glucose degree-cap-3, timeout 240s nice -n 10: no verdict
+(timeout). No SAT/UNSAT claim for m=19; bounds 100<=ex(16;K6,6)<=101 stand.

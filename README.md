@@ -85,3 +85,6 @@ reviewed. Partial finite result only — not a complete solution of
 Erdős Problem #714 and not a prize claim.
 
 Repository: https://github.com/davidbp87-droid/erdos-714-exact-2r-plus-4
+
+
+Correction (2026-12-24, review i2q9oj): ex(12; K_{4,4})=49 is already in Zenodo record 25545931 (22 December 2026), cited here. As far as the reviewer found, the r=5 value and the r=6 bounds in this package are ours.
